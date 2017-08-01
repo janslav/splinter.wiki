@@ -1,0 +1,3 @@
+[http://pitest.org](http://pitest.org) is a mature mutation analysis tool for Java. Contains quite a bit of documentaiton, including some theory. Can be a valuable inspiration for us.
+
+[http://nester.sourceforge.net/](http://nester.sourceforge.net/) is a .NET port of Jester, which is another Java mutator. Both are dead apparently. Nester however could be useful as inspiration (and code source :) for rendering results.
